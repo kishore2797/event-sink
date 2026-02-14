@@ -1,0 +1,11 @@
+{
+  "name": "07-event-sink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event Sink - Event-sourced state store",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}

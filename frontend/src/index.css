@@ -1,0 +1,21 @@
+:root {
+  --bg: #0c0d0e;
+  --surface: #141618;
+  --surface2: #1c1e22;
+  --border: #2d3138;
+  --text: #f4f4f5;
+  --muted: #71717a;
+  --accent: #06b6d4;
+  --accent-dim: #0891b2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
